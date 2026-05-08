@@ -3,7 +3,7 @@ public class Inherit {
         child c=new child();
         c.details();
         c.dsa();
-        c.impl();
+        c.impl() ;
     }
 }
 class Parent{
